@@ -54,6 +54,10 @@ body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;margin:0;col
 #en #cald>div{font-size:15px!important}#en #cald a[data-cd]{min-width:36px!important;padding:8px 0!important}
 #en #cald span{font-size:14px!important}
 #en .bk0{display:block}#en .cd .bt{margin:12px 0 0}#en .bt.main .ic{filter:none}
+#en .bt.nav{border-color:var(--navy);box-shadow:0 2px 0 var(--navy);position:relative;padding-right:40px;min-height:70px;font-size:18.5px}
+#en .bt.nav:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-54%);font-size:30px;line-height:1;color:var(--navy)}
+#en .bt.nav:active{transform:translateY(2px);box-shadow:none}
+#en.big .bt.nav{font-size:21px}
 </style><script>document.documentElement.className="en1";addEventListener("load",function(){if(!window.__enOK){document.documentElement.className="";var e=document.getElementById("en");if(e)e.hidden=true}});</script></head><body><div id=en hidden><div class=hd><h1>令和8年熊本地震<br>被災者支援情報リンク集</h1><button id=enbig type=button>文字を大きく</button></div><div id=env></div></div><div id=enback hidden><button type=button>← かんたんな入口に戻る</button></div><div class=wrap id=pagetop>
 <h1>令和8年熊本地震 被災者支援情報リンク集　（2026年12月28日改訂）【モバイル版】</h1>
 <div class=note>リンク名をクリックで該当ページへ。状態は目安（空欄＝未確認）。制度が適用されるか・受付中かは必ず自治体の窓口等にお問い合わせください。災害救助法は熊本県21市町村に適用（令和8年7月28日）。市町独自の個別制度は被災自治体別（このページ下部）を参照。</div>
@@ -2059,15 +2063,16 @@ chosa:{l:'被害の調査・判定のしかたを知りたい',c:'り災証明',
 shashin:{l:'写真の撮り方・被害の記録',c:'り災証明',th:['り災証明書'],p:['建物被害調査のトリセツ'],pt:['shashin','saki'],r:['shomei','katazuke'],w:[['(写真|撮影|動画).{0,14}(撮|とら|とって|残|必要|ない|無い|前)',5],['写真',3],['被害の記録',4]]},
 /* --- 住まい --- */
 bs:{l:'雨漏り・屋根の緊急の修理（ブルーシートなど）',c:'家の修理',th:['緊急修理（ブルーシート等）','応急修理'],p:['住宅の応急修理・ブルーシート','被災した住宅の応急修理'],pt:['bs','daikin','shashin'],r:['oukyu','shomei','gyosha'],w:[['(雨漏|雨もり|あまもり|あま漏り|雨が(入|ふきこ|吹き込))',5],['ぶるーしーと|しーと(を|張|貼)',6],['緊急(の)?修理',6],['(屋根|瓦|かわら|棟)',3],['(すぐ|急いで|急ぎ).{0,8}(直|修理)',2]]},
-oukyu:{l:'家を直したい（応急修理など）',c:'家の修理',th:['応急修理','緊急修理（ブルーシート等）'],p:['被災した住宅の応急修理','住まいるダイヤル','災害復興住宅融資','住宅補修費'],pt:['daikin','heikyu','heikyu2','saki'],r:['bs','nijichosa','shienkin','jutakukari','gyosha'],w:[['応急修理',6],['(修理|修繕|しゅうり|補修|りふぉーむ|直し|直す|直せ|なおし|なおす)',3],['(壁|柱|床|天井|窓|がらす|さっし|とあ|ドア|戸|基礎|外壁|内装|玄関|廊下|たいる|くろす|といれ|便所|台所|きっちん|風呂場|給湯|えこきゅーと|ぼいらー|浄化槽|配管).{0,16}(壊れ|こわれ|割れ|ひび|開か|閉ま|傾|外れ|落ち|剥が|使え|故障|だめ|ずれ|直)',4],['(ひび|亀裂|傾い|傾き|かたむ|すきま|隙間|歪|ゆが)',3],['住み(続け|つづけ)',3],['(業者|工事|見積).{0,14}(修理|直|高|でき|来)',2],['(壊れ|こわれ)た(家|自宅)',1],[家+'(が|は).{0,6}(壊れ|こわれ)',2]]},
+oukyu:{l:'家を直したい（応急修理など）',c:'家の修理',th:['応急修理','緊急修理（ブルーシート等）'],p:['被災した住宅の応急修理','住まいるダイヤル','災害復興住宅融資','住宅補修費'],pt:['daikin','heikyu','heikyu2','saki'],r:['bs','nijichosa','shienkin','jutakukari','gyosha'],w:[['応急修理',6],['(修理|修繕|しゅうり|補修|りふぉーむ|直し|直す|直せ|なおし|なおす)',3],['(壁|柱|床|天井|窓|がらす|さっし|とあ|ドア|戸|基礎|外壁|内装|玄関|廊下|たいる|くろす|といれ|便所|台所|きっちん|風呂場|給湯|えこきゅーと|ぼいらー|浄化槽|配管).{0,16}(壊れ|こわれ|割れ|ひび|開か|閉ま|傾|外れ|落ち|剥が|使え|故障|だめ|ずれ|直)',4],['(ひび|亀裂|傾い|傾き|かたむ|すきま|隙間|歪|ゆが)',3],['住み(続け|つづけ)',3],['(業者|工事|見積).{0,14}(修理|直|高|でき|来)',2],['(壊れ|こわれ)た(家|自宅)',1],[家+'(が|は|も).{0,6}(壊れ|こわれ)',3]]},
 ido:{l:'井戸が濁った・枯れた・壊れた',c:'給水',th:['上下水道','応急修理'],p:['被災した井戸の応急修理'],pt:['ido'],r:['kyusui'],w:[['(井戸|いど(が|の|水))',6]]},
 tatekae:{l:'建て替えたい・家を買いたい',c:'建替',th:['住まいの再建（建設・購入・修理）','住まいの総合案内','住まいの再建（その他）'],p:['被災者生活再建支援金について','災害復興住宅融資','建築確認等の手数料の免除'],pt:['kasan','kasandl','tesuryo'],r:['shienkin','jutakukari','kaitai','nijuloan'],w:[['(建て?替|建て?直|たてかえ|たてなお|新築|再建)',4],['(家|自宅|住宅|中古|まんしょん|土地).{0,8}(買|購入|建て(る|たい))',4],['住み替え|住みかえ',4],['(この|今の)(土地|場所|ところ).{0,10}(住みたくない|離れ|出)',5],['年金暮らし.{0,20}ろーん|高齢.{0,14}ろーん|ろーん.{0,6}組めない',3]]},
+mayou:{l:'修理・解体・建て替え・仮設で迷っている',c:'相談したい',th:['応急修理','解体（公費・自費）','応急仮設住宅（みなし仮設・建設型）','被災者生活再建支援金'],p:['住宅再建ロードマップ','支援制度診断アプリ','住まいるダイヤル','住まいサポートダイヤル','災害無料相談'],pt:['heikyu','heikyu2','kaitaishien','kasan','saki'],r:['oukyu','kaitai','tatekae','shienkin','nijichosa'],w:[['(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る).{0,24}(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る).{0,24}(迷|悩|決め|決まら|どっち|どちら|わから|分から|選)',14],['(迷|悩|どっち|どちら).{0,24}(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る).{0,16}(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る)',14],['(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る)[^。、]{0,6}か[、 ]?(それとも|または)?.{0,8}(修理|直す|直し|直そ|なおす|解体|壊す|壊し|こわす|取り壊|建て?替|建て?直|仮設|買う|買い|購入|借りる|賃貸|住み続け|引っ越|市営|売る).{0,8}(か|した方|ほうが|方が)',12],['(家|住まい|自宅)(を|は)?.{0,8}(どうするか|どうしたら|どうすれば).{0,14}(迷|悩|決め|わから|分から)',9],['(直す|直し|修理).{0,10}(価値|意味|べき)',8]]},
 chintai:{l:'アパートなどを借りて住みたい',c:'建替',th:['住まいの再建（賃貸）','公営・市営・定住促進住宅','応急仮設住宅（みなし仮設・建設型）'],p:['賃貸型応急住宅','被災者生活再建支援金について'],pt:['minashi','kasan'],r:['kasetsu','koei','yachin'],w:[['(あぱーと|まんしょん|賃貸|借家|貸家|部屋).{0,14}(借り(て|たい|る)|探|入り|住みたい|引っ越)',5],['(引っ越|引越|転居)',4],['敷金.{0,8}(払|ない|高)',3]]},
 ooya:{l:'大家さん・借家のこと（修理・立ち退き・家賃・敷金）',c:'相談したい',th:['専門家相談会・各種相談会'],p:['災害ADR','災害無料相談','無料電話法律相談','法律問題Q&A'],pt:['adr','qa'],r:['chintai','kasetsu','bengoshi'],w:[['(大家|家主|貸主|管理会社|不動産屋)',5],['(借家|あぱーと|賃貸|まんしょん|部屋).{0,16}(出(て|る|され|ろ)|立ち退|退去|壊れ|全壊|半壊|修理|家賃は|契約)',5],['(立ち退|立退|出て(い|行)け|追い出)',5],['敷金.{0,8}(返|戻)',6],['借(家|り)人',3]]},
 jiban:{l:'地盤・がけ・石垣・液状化',c:'建替',th:['住まいの再建（地盤等）','被災住宅の障害物の除去','住まいの再建（その他）'],p:['移転促進','被害認定フロー（液状化','障害物の除去'],pt:['iten'],r:['nijichosa','tatekae','adr'],w:[['(地盤|液状化|擁壁|石垣|石積|がけ|崖|法面|宅地|盛土|土砂|地割れ|裏山|れっどぞーん)',5],['(砂|泥).{0,8}(出て|噴|吹)',4],['(沈ん|沈下|沈む|地面)',3],['かさ上げ',4]]},
-kaitai:{l:'家を解体したい（公費解体・自費解体）',c:'家を解体',th:['解体（公費・自費）'],p:['公費解体'],pt:['kaitaishien','heikyu','saki'],r:['shienkin','nijichosa','tatekae','kaitaimeigi','nijuloan'],w:[['(公費|自費)(解体)?',5],['(解体|かいたい)',5],['(取り|とり)(壊|こわ)',5],[家+'?(を|は|が).{0,10}(壊し(たい|て(ほし|もら|くれ))|こわしたい)',5],['壊したい|壊してほし',4],['(ぶろっく|塀|納屋|倉庫|蔵|小屋|離れ).{0,8}(撤去|壊し|片付|取り除)',5],['更地',4],['(塀|壁|家|建物|小屋|蔵).{0,12}倒れそう',7],['(壊す|こわす)(しか|こと|か|べき)',5],['空き?家',2],['(潰れ|つぶれ|倒壊|ぺしゃんこ)',3]]},
+kaitai:{l:'家を解体したい（公費解体・自費解体）',c:'家を解体',th:['解体（公費・自費）'],p:['公費解体'],pt:['kaitaishien','heikyu','saki'],r:['shienkin','nijichosa','tatekae','kaitaimeigi','nijuloan'],w:[['(公費|自費)(解体)?',5],['(解体|かいたい)',5],['(取り|とり)(壊|こわ)',5],[家+'?(を|は|が).{0,10}(壊し(たい|て(ほし|もら|くれ))|こわしたい)',5],['(壊し|こわし)(たい|て(ほし|もら|くれ|いい))',5],['壊せ(る|ま|ん)',5],['(ぶろっく|塀|納屋|倉庫|蔵|小屋|離れ).{0,8}(撤去|壊し|片付|取り除)',5],['更地',4],['(塀|壁|家|建物|小屋|蔵).{0,12}倒れそう',7],['(壊す|こわす)(しか|こと|か|べき)',5],['空き?家',2],['(潰れ|つぶれ|倒壊|ぺしゃんこ)',3]]},
 kaitaimeigi:{l:'亡くなった人の名義の家・土地',c:'相談したい',th:['専門家相談会・各種相談会'],p:['災害無料相談','無料電話法律相談','司法書士による災害時','法律問題Q&A'],pt:['souzoku','qa'],r:['kaitai','souzoku'],w:[['名義',4],['(亡くなった|死んだ|他界).{0,14}(名義|まま|家|土地)',2],['(相続|登記).{0,8}(していない|してない|まだ)',4]]},
-kasetsu:{l:'仮設住宅に入りたい（みなし仮設・建設型）',c:'避難・当座',th:['応急仮設住宅（みなし仮設・建設型）','公営・市営・定住促進住宅'],p:['賃貸型応急住宅','建設型応急住宅','県営住宅等の一時的な入居'],pt:['minashi','heikyu2','minashitaisho'],r:['kasetsukikan','koei','oukyu','hotel'],w:[['(仮設|かせつ|仮住まい|みなし)',5],['(住む|すむ|住める|暮らす)(ところ|所|場所|家|とこ)',4],['(住め|すめ)(ない|なく|ん)',3],['(親戚|親せき|娘|息子|実家|友人|知人|子ども).{0,10}(家|とこ|ところ|方)?に.{0,6}(いま|いる|おり|住ん|身を寄せ|世話|避難|泊)',4],['行(くところ|き場)がない',4]]},
+kasetsu:{l:'仮設住宅に入りたい（みなし仮設・建設型）',c:'避難・当座',th:['応急仮設住宅（みなし仮設・建設型）','公営・市営・定住促進住宅'],p:['賃貸型応急住宅','建設型応急住宅','県営住宅等の一時的な入居'],pt:['minashi','heikyu2','minashitaisho'],r:['kasetsukikan','koei','oukyu','hotel'],w:[['(仮設|かせつ|仮住まい|みなし)',5],['(住む|すむ|住める|暮らす)(ところ|所|場所|家|とこ)',4],['(住め|すめ)(ない|なく|ん)',3],['(親戚|親せき|娘|息子|実家|友人|知人|子ども).{0,10}(家|とこ|ところ|方)?に.{0,6}(いま|いる|おり|住ん|身を寄せ|世話|避難|泊)',4],['行(くところ|き場)がない',4],['(家|住まい)(を|も).{0,6}(なくし|失)',5]]},
 kasetsukikan:{l:'仮設住宅の期限・延長・そのあとの住まい',c:'避難・当座',th:['応急仮設住宅の入居期間・延長・退去','応急仮設住宅（みなし仮設・建設型）','公営・市営・定住促進住宅'],p:['賃貸型応急住宅','県営住宅等の一時的な入居'],pt:['minashi'],r:['koei','tatekae','chintai'],w:[['(仮設|みなし).{0,14}(期限|いつまで|延長|切れ|退去|出(た|る|な)|あと|後|2年)',7],['(期限|延長).{0,10}仮設',6]]},
 koei:{l:'市営住宅・県営住宅に入りたい',c:'避難・当座',th:['公営・市営・定住促進住宅'],p:['県営住宅等の一時的な入居','市営住宅の一時提供'],pt:['kenei'],r:['kasetsu','chintai'],w:[['(市営|県営|町営|村営|公営|団地)(の)?(住宅)?|復興住宅',6]]},
 hinanjo:{l:'避難所を知りたい',c:'避難・当座',th:['避難所（開設情報）','避難情報等'],p:['ホテル等への避難'],pt:['hotel'],r:['hotel','kasetsu','petto'],w:[['避難(所|場所)',4],['避難',1],['(車中泊|車で寝|車の中で|車に泊)',5],['てんと',3]]},
@@ -2077,8 +2082,8 @@ shienkin:{l:'被災者生活再建支援金',c:'もらえる',th:['被災者生�
 gienkin:{l:'義援金',c:'もらえる',th:['義援金'],p:['きくみみ熊本'],pt:[],r:['shienkin','mimai'],w:[['(義援金|義捐金|ぎえんきん)',8],['(振り?込|ふりこ).{0,6}(まだ|いつ|れない|ない)',2]]},
 mimai:{l:'見舞金',c:'もらえる',th:['災害見舞金（市町村独自）','義援金'],p:['災害弔慰金・災害障害見舞金'],pt:[],r:['gienkin','shienkin'],w:[['見舞い?金|みまいきん',8]]},
 choui:{l:'家族が亡くなった・重い障害が残った',c:'もらえる',th:['災害弔慰金・災害障害見舞金','災害関連死の認定'],p:['災害弔慰金・災害障害見舞金'],pt:['choui'],r:['souzoku','gienkin','bengoshi'],w:[['(弔慰金|関連死|障害見舞金)',8],['(家族|夫|妻|父|母|親|祖父|祖母|息子|娘|子|主人|旦那|おじい|おばあ|兄|弟|姉|妹).{0,14}(亡くな|なくなりま|死亡|死ん|他界)',7],['(亡くなった場合|死亡し)',4],['(けが|怪我|重傷|後遺症|障害が残)',5]]},
-ikura:{l:'使える支援の全体を知りたい',c:'相談したい',th:['支援制度一覧','総合ページ（災害特設）','窓口等'],p:['ひさぽ','支援制度診断アプリ','きくみみ熊本','各種制度の概要（防災庁'],pt:['hantei','shientaisho'],r:['shomei','shienkin','bengoshi'],w:[['(支援|制度|補助|助成).{0,10}(まとめ|一覧|全体|種類|どんな|何があ|なにがあ|全部)',6],['(何|なに)(か|が|を)?.{0,4}(もらえ|使え|支援)',4],['(これから|まず|最初に|今後).{0,14}(何|なに|どう)',5],['(どう|どぎゃん|どがん|なん)(したら|すれば|しよう|すっと)',4],['(どこ|誰|だれ).{0,8}(聞|きけ|相談|行け|頼|電話|連絡)',5],['(わから|分から|わかんな|分かりま)',2],['(半壊|全壊|一部損壊)(しました|した|って言われ|と言われ|と判定)',2]]},
-moraeru:{l:'もらえるお金を調べたい',c:'もらえる',th:['被災者生活再建支援金','義援金','災害見舞金（市町村独自）'],p:['被災者生活再建支援金について'],pt:['shientaisho','hantei'],r:['shienkin','gienkin','mimai','kojin','komatta'],w:[['(もらえ|貰え|給付|補助金|助成金)',3],['(お金|おかね|金|費用).{0,4}(がない|が無い|がなく|が足り|に困|がかか|ない)',3],['(補助|助成|いくら)',2],['(家具|家電|冷蔵庫|洗濯機|えあこん|てれび|布団).{0,14}(壊|こわ|買|だめ|ほし|水)',4],['お金',1]]},
+ikura:{l:'使える支援の全体を知りたい',c:'相談したい',th:['支援制度一覧','総合ページ（災害特設）','窓口等'],p:['ひさぽ','支援制度診断アプリ','きくみみ熊本','各種制度の概要（防災庁'],pt:['hantei','shientaisho'],r:['shomei','shienkin','bengoshi'],w:[['(支援|制度|補助|助成).{0,10}(まとめ|一覧|全体|種類|どんな|何があ|なにがあ|全部)',6],['(何|なに)(か|が|を)?.{0,4}(もらえ|使え|支援)',4],['(これから|まず|最初に|今後).{0,14}(何|なに|どう)',5],['(どう|どぎゃん|どがん|なん)(したら|すれば|しよう|すっと)',4],['(どこ|誰|だれ).{0,8}(聞|きけ|相談|行け|頼|電話|連絡)',5],['(電話|役所|役場).{0,14}(つなが|たらい回し|出てくれ)',5],['(わから|分から|わかんな|分かりま)',2],['(半壊|全壊|一部損壊)(しました|した|って言われ|と言われ|と判定)',2]]},
+moraeru:{l:'もらえるお金を調べたい',c:'もらえる',th:['被災者生活再建支援金','義援金','災害見舞金（市町村独自）'],p:['被災者生活再建支援金について'],pt:['shientaisho','hantei'],r:['shienkin','gienkin','mimai','kojin','komatta'],w:[['(^|[^てで])もらえ|貰え|給付|補助金|助成金',3],['(お金|おかね|金|費用).{0,4}(がない|が無い|がなく|が足り|に困|がかか|ない)',3],['(補助|助成|いくら)',2],['(家具|家電|冷蔵庫|洗濯機|えあこん|てれび|布団).{0,14}(壊|こわ|買|だめ|ほし|水)',4],['お金',1]]},
 komatta:{l:'毎日の生活費に困っている（生活保護など）',c:'生活に困',th:['生活保護・生活困窮の相談','生活福祉資金'],p:['生活にお困りの方のための相談窓口','生活困窮者自立支援','生活保護'],pt:['jukyo','koguchi'],r:['karitai','yachin','shitsugyo'],w:[['生活保護|せいかつほご',7],['(生活|暮らし).{0,6}(でき(ない|ん|ま)|苦し|困|費がな|が不安|やっていけ)',5],['(食費|食べ(る|物|もの)|米|ご飯).{0,8}(ない|無い|買え|困)',6],['(貯金|貯え|手持ち|所持金|現金).{0,10}(ない|無|底|尽|減|なくな)',5],['(収入|年金だけ|稼ぎ).{0,10}(ない|なく|無|減|途絶)',4],['(お金|おかね|金).{0,4}(がない|が無い|がなく|が足り|に困|ない)',2],['困窮',5]]},
 yachin:{l:'家賃が払えない',c:'生活に困',th:['生活保護・生活困窮の相談','生活福祉資金'],p:['生活困窮者自立支援','生活にお困りの方のための相談窓口'],pt:['jukyo'],r:['komatta','chintai','ooya'],w:[['家賃.{0,14}(払え|はらえ|補助|助成|心配|きつ|苦し|滞納|待)',8],['家賃',2],['住居確保',8]]},
 karitai:{l:'お金を借りたい（生活費など）',c:'借りれる',th:['生活福祉資金','災害援護資金（貸付）'],p:['緊急小口資金','令和8年熊本地震に係る災害援護資金','総合支援資金','母子父子寡婦'],pt:['koguchi','engo'],r:['komatta','jutakukari','shienkin'],w:[['(お金|おかね|生活費|資金|金|費用).{0,6}(借り|貸し|かりたい)',6],['(貸付|貸し付け|融資|無利子|低金利|保証人|緊急小口|援護資金|福祉資金)',5],['(貸して|借り)(ほしい|くれ|られ|れる|たい)',3]]},
@@ -2111,11 +2116,11 @@ bunkazai:{l:'文化財・神社・お寺・古い建物',c:'ペット',th:['伝�
 mise:{l:'お店・会社を立て直したい',c:'事業',th:['事業者支援（相談・支援制度）'],p:['事業者向け相談窓口','くまもと事業者再出発支援補助金','小規模事業者持続化補助金','日本政策金融公庫 災害復旧貸付','被災中小企業'],pt:[],r:['jugyoin','nijuloan','zeikin'],w:[['(店舗|お店|店が|店を|工場|事務所|商売|自営|営業|事業|開業|廃業|なりわい|中小企業|売上|個人事業|食堂|美容室|理容|床屋|民宿|飲食|商店)',6],['持続化|再出発',8],['(機械|設備)',4],['会社を(や|経営|営)',5],['(経営|営んで)',8]]},
 jugyoin:{l:'従業員を休ませている',c:'事業',th:['事業者支援（相談・支援制度）'],p:['雇用調整助成金','産業雇用安定助成金','厚生年金保険料等の納期限'],pt:[],r:['mise'],w:[['(従業員|社員|すたっふ|ぱーとさん|雇って)',7],['(雇用調整|雇調金)',8]]},
 nougyo:{l:'農業・畜産・漁業・林業',c:'事業',th:['農業'],p:['農林水産業者向け金融相談'],pt:[],r:['mise','jiban'],w:[['(農業|農家|農地|田んぼ|田畑|畑|水田|用水路|水路|作物|米づくり|いぐさ|い草|とまと|びにーるはうす|はうす(が|を|の)|農機|とらくたー|こんばいん|牛舎|豚舎|鶏舎|畜産|牛(が|を|舎)|漁業|漁師|漁船|船(を|が|の)|林業|山林|果樹)',7]]},
-shitsugyo:{l:'仕事を失った・休業で給料が出ない',c:'仕事',th:['雇用（離職者・休職者支援）'],p:['雇用保険の失業等給付','未払賃金立替払','総合労働相談','被災した労働者'],pt:['koyou','mibarai'],r:['komatta','karitai'],w:[['(失業|解雇|くび(に|を)|首に|離職|雇い?止め|内定)',7],['(給料|給与|賃金|ぼーなす|休業手当)',6],['(仕事|職場|勤務先|勤め先|会社|ばいと|ぱーと(が|の|で|を)).{0,14}(行け|なくな|ない|休|探|辞め|潰れ|倒産|失)',6],['(はろーわーく|就職|求職|再就職)',7],['(来なくて|辞めて|やめて).{0,8}(言われ|くれ)',6],['(ばいと|ぱーと|勤め|働).{0,8}(先|口).{0,10}(閉|つぶ|休|な)',6],['(働け|働く|働き)',4]]},
+shitsugyo:{l:'仕事を失った・休業で給料が出ない',c:'仕事',th:['雇用（離職者・休職者支援）'],p:['雇用保険の失業等給付','未払賃金立替払','総合労働相談','被災した労働者'],pt:['koyou','mibarai'],r:['komatta','karitai'],w:[['(失業|解雇|くび(に|を)|首に|離職|雇い?止め|内定)',7],['(給料|給与|賃金|ぼーなす|休業手当)',6],['(仕事|職場|勤務先|勤め先|会社|ばいと|ぱーと(が|の|で|を|も)).{0,14}(なくし|失っ|行け|なくな|ない|休|探|辞め|潰れ|倒産|失)',6],['(はろーわーく|就職|求職|再就職)',7],['(来なくて|辞めて|やめて).{0,8}(言われ|くれ)',6],['(ばいと|ぱーと|勤め|働).{0,8}(先|口).{0,10}(閉|つぶ|休|な)',6],['(働け|働く|働き)',4]]},
 /* --- 相談・法律 --- */
 bengoshi:{l:'弁護士などに無料で相談したい・相談会を知りたい',c:'相談したい',th:['専門家相談会・各種相談会'],p:['災害無料相談','無料電話法律相談','法テラス熊本','士業の専門家による'],pt:[],r:['adr','ikura'],w:[['(弁護士|司法書士|行政書士|法てらす|法律|税理士|建築士)',6],['相談(会|した|でき|先|窓口|に乗)',5],['(裁判|訴え|訴訟|調停|弁償|損害賠償)',5],['(離婚|別れたい|養育費)',7],['境界',6],['相談',1]]},
-adr:{l:'近所・隣の家とのもめごと（塀・瓦など）',c:'相談したい',th:['専門家相談会・各種相談会'],p:['災害ADR','震災調停','災害無料相談','無料電話法律相談'],pt:['adr','qa'],r:['bengoshi','kaitai'],w:[['(隣|となり|近所|向かい|裏の家|他人|人の家|人の車)',4],['(塀|瓦|壁|木|ぶろっく|屋根).{0,14}(隣|となり|近所|人の|倒れて|当た|落ち).{0,14}(迷惑|車|家|壊|弁償|当た|きた|けが)',5],['(もめ|揉め|とらぶる|争|けんか|苦情|文句|迷惑)',5],['(adr|話し合い|仲裁|あっせん)',5]]},
-gyosha:{l:'業者とのトラブル・高い請求・怪しい訪問',c:'相談したい',th:['専門家相談会・各種相談会'],p:['消費者ホットライン','悪質商法','住まいるダイヤル','災害ADR','災害無料相談'],pt:['s188','sumai','adr'],r:['oukyu','bengoshi'],w:[['(業者|工事|点検|大工|工務店|りふぉーむ|見積|契約).{0,20}(高額|高い請求|請求|来な|来ない|逃げ|連絡(が|つ)|怪し|あやし|だま|騙|とらぶる|きゃんせる|解約|やめたい|ずさん|手抜き|取って|持ち逃げ)',9],['(詐欺|だまさ|騙さ|悪質|怪し|あやし|くーりんぐ|押し売り|消費者)',7],['(高額|高い)(な)?請求',7],['(訪問|突然来|点検に来)',4],['(無料|ただ|保険)で.{0,8}(直|修理).{0,16}(言|電話|来|勧)',9]]},
+adr:{l:'近所・隣の家とのもめごと（塀・瓦など）',c:'相談したい',th:['専門家相談会・各種相談会'],p:['災害ADR','震災調停','災害無料相談','無料電話法律相談'],pt:['adr','qa'],r:['bengoshi','kaitai'],w:[['(隣|となり|近所|向かい|裏の家|他人|人の家|人の車)',4],['(塀|瓦|壁|木|ぶろっく|屋根).{0,14}(隣|となり|近所|人の|倒れて|当た|落ち).{0,14}(迷惑|車|家|壊|弁償|当た|きた|けが)',5],['(もめ|揉め|とらぶる|争|けんか|苦情|文句|迷惑)',5],['(塀|壁|家|車).{0,6}壊され',7],['(adr|話し合い|仲裁|あっせん)',5]]},
+gyosha:{l:'業者とのトラブル・高い請求・怪しい訪問',c:'相談したい',th:['専門家相談会・各種相談会'],p:['消費者ホットライン','悪質商法','住まいるダイヤル','災害ADR','災害無料相談'],pt:['s188','sumai','adr'],r:['oukyu','bengoshi'],w:[['(業者|工事|点検|大工|工務店|りふぉーむ|見積|契約).{0,20}(高額|高い請求|請求|来な|来ない|逃げ|連絡(が|つ)|怪し|あやし|だま|騙|とらぶる|きゃんせる|解約|やめたい|ずさん|手抜き|取って|持ち逃げ)',9],['(詐欺|だまさ|騙さ|悪質|怪し|あやし|くーりんぐ|押し売り|消費者)',7],['(高額|高い)(な)?請求',7],['(訪問|突然来|点検に来)',4],['(勝手に|無断で).{0,10}(工事|修理|契約|直)',9],['(無料|ただ|保険)で.{0,8}(直|修理).{0,16}(言|電話|来|勧)',9]]},
 souzoku:{l:'相続・相続放棄',c:'相談したい',th:['専門家相談会・各種相談会'],p:['相続放棄・限定承認の熟慮期間の延長','相続の承認又は放棄の期間','司法書士による災害時','災害無料相談'],pt:['souzoku','qa'],r:['kaitaimeigi','bengoshi'],w:[['(相続|そうぞく|遺産|遺言)',8],['(亡くなった|死んだ).{0,12}(借金|財産|土地|家|預金|通帳)',3]]},
 /* --- なくした --- */
 tsucho:{l:'通帳・印鑑・キャッシュカードをなくした',c:'大事な物',th:[],p:['預金の払戻し','銀行カード等の紛失','実印・印鑑登録カード'],pt:['tsucho'],r:['mynumber','kenri'],w:[['(通帳|印鑑|はんこ|判子|実印|きゃっしゅかーど|銀行(の)?かーど|くれじっとかーど)',7],['(預金|貯金|銀行).{0,6}(おろ|下ろ|引き出)',6]]},
@@ -2263,39 +2268,42 @@ const log=p=>{try{window.goatcounter&&window.goatcounter.count&&window.goatcount
 const FREQ=(window.ENTRY_FREQ||[]).filter(n=>G.cities.some(c=>c[1]===n));
 const btn=(act,arg,t,s='',ic='',cls='')=>`<button class="bt ${cls}" data-a="${act}" data-v="${esc(arg)}">${ic?`<span class=ic aria-hidden=true>${ic}</span>`:''}<span>${esc(t)}${s?`<small>${esc(s)}</small>`:''}</span></button>`;
 const NOTE='<div class=nt>このサイトは、公式の案内がある場所をお知らせするものです。<b>対象になるか、金額、期限は、必ずリンク先のページか窓口で確かめてください。</b></div>';
-const step=(n,t)=>`<div class=sm style="margin-top:18px">質問 ${n} / ${t}</div><div class=pg><i style="width:${n/t*100}%"></i></div>`;
+const step=(n,t)=>`<div class=sm style="margin-top:18px">質問 ${n}</div><div class=pg><i style="width:${n/t*100}%"></i></div>`;
 const V={
-home:()=>`<h2 class=hero tabindex=-1>あなたの市町村の<br>支援の窓口と期限を、<br>2つの質問で探せます</h2>
-${btn('go','city','はじめる','市町村と、困っていることを選ぶだけ','','main')}
-${btn('go','write','困っていることを書いて探す','例：雨漏りがするけどお金がない','✏️')}
-${btn('dest','相談したい','無料の相談会・弁護士に相談する',document.getElementById('cald')?'相談会カレンダーを見る':'','📅')}
-${SEC['外国人の方へ／Foreign languages']?btn('dest','外国人の方へ／Foreign languages','外国人の方へ／Foreign languages','','🌐'):''}
-${btn('list','','全部の一覧を見る','くわしく調べたい方、支援する方','📋')}
+home:()=>`<h2 class=hero tabindex=-1>被災された方の<br>支援の窓口と期限を探せます</h2>
+<div class=ln>探し方を選んで、押してください</div>
+${btn('go','city','選んで探す','簡単な質問に答えて探します','👆','nav')}
+${btn('go','write','書いて探す','困っていることを、言葉で入力します','✏️','nav')}
+${btn('dest','相談したい','相談会・相談先を見る',document.getElementById('cald')?'無料相談会のカレンダー・電話相談':'弁護士などの無料相談','📅','nav')}
+${SEC['外国人の方へ／Foreign languages']?btn('dest','外国人の方へ／Foreign languages','外国人の方へ','Foreign languages','🌐','nav'):''}
+${btn('list','','全部の一覧を見る','くわしく調べたい方、支援する方','📋','nav')}
 ${NOTE}
 <h3>先に知っておきたいこと</h3>
 <div class=cd><p><b>り災証明書の判定で、使える支援が変わります。</b></p><p class=sm style="margin:0">判定に納得できないときは、市町村に二次調査（再調査）を申請できます。修理や解体を始める前に申請するのが安全です。</p>${btn('dest','り災証明・被害の証明','り災証明・再調査の案内を見る','','📄')}</div>
 <div class=cd><p style="margin:0"><b>修理の代金を払う前に、市町村へ相談を。</b></p><p class=sm style="margin:0">先に業者へ代金を払うと、応急修理の制度を使えなくなります。</p></div>
-${window.ENTRY_NEWS?'<h3>お知らせ</h3>'+window.ENTRY_NEWS:''}<h3>このサイトについて</h3><p class=sm>弁護士が作成した案内で、行政機関のサイトではありません。<br>運営：弁護士 中山泰誠（兵庫県弁護士会所属）<br>${esc(window.ENTRY_REV||'')}</p><p class=sm>${window.ENTRY_LINKS||''}</p>`,
+${window.ENTRY_NEWS?'<h3>お知らせ</h3>'+window.ENTRY_NEWS:''}<h3>このサイトについて</h3><p class=sm>弁護士が作成した案内で、行政機関のサイトではありません。<br>運営：弁護士 中山泰誠（兵庫県弁護士会所属）<br>${esc(window.ENTRY_REV||'')}</p><p class=sm>押されたボタンと、「送る」を押された文だけを、サイトの改善のために匿名で記録しています（Cookieは使いません）。</p><p class=sm>${window.ENTRY_LINKS||''}</p>`,
 city:()=>{const by={};const yomi=r=>document.getElementById('c_'+r).dataset.y||'';
  const rows=['あいうえお','かきくけこがぎぐげご','さしすせそざじずぜぞ','たちつてとだぢづでど','なにぬねの','はひふへほばびぶべぼ','まみむめも','やゆよ','らりるれろ','わをん'];
  G.cities.forEach(c=>{const y=yomi(c[0])[0],i=rows.findIndex(r=>r.includes(y));(by[i]=by[i]||[]).push(c)});
  const b=c=>`<button class=bt data-a=city data-v="${c[0]}">${esc(c[1])}</button>`;
- return step(1,2)+`<h2 tabindex=-1>被災したときに住んでいた市町村は？</h2>${FREQ.length?`<div class=ln>よく選ばれている市町村</div><div class=gr>${FREQ.map(n=>b(G.cities.find(c=>c[1]===n))).join('')}</div>`:''}
+ return step(1,3)+`<h2 tabindex=-1>被災したときに住んでいた市町村は？</h2>${FREQ.length?`<div class=ln>よく選ばれている市町村</div><div class=gr>${FREQ.map(n=>b(G.cities.find(c=>c[1]===n))).join('')}</div>`:''}
  ${rows.map((r,i)=>by[i]?`<div class=ln>${r[0]}行</div><div class=gr>${by[i].sort((a,z)=>yomi(a[0]).localeCompare(yomi(z[0]),'ja')).map(b).join('')}</div>`:'').join('')}
  <div class=ln>一覧にないとき</div>${btn('city','0','市町村を選ばずに進む','県と国の案内だけを表示します')}`},
-topic:()=>step(2,2)+`<h2 tabindex=-1>いま、何に困っていますか？</h2>${G.cats.slice(0,S.all?99:5).map(c=>{const k=clean(c[0]);return btn('dest',k,nm(k),sub(k),IC[k])}).join('')}${S.all?Object.keys(SEC).map(k=>btn('dest',k,nm(k),sub(k),IC[k])).join(''):btn('more','','そのほかのこと','水道・仕事・医療・子ども・車・ごみ など','＋')}${btn('go','write','選べないので、書いて探す','','✏️')}`,
-kids:()=>`<div class=ch>${esc(nm(S.k))}</div><h2 tabindex=-1>近いものを選んでください</h2>${D[S.k].kids.map(k=>btn('dest',k,nm(k),sub(k),IC[k])).join('')}`,
-write:()=>`<h2 tabindex=-1>困っていることを、<br>そのまま書いてください</h2><p class=sm>短くても、話し言葉でも大丈夫です。お名前や住所は書かないでください。</p><textarea id=enq aria-label="困っていること" aria-describedby=ener placeholder="例：雨漏りがするけどお金がない">${esc(Q0)}</textarea><div class=er id=ener aria-live=polite></div>${btn('find','','近い案内を探す','','🔍','main')}<div id=enr aria-live=polite></div><p class=sm>書いた内容は、お使いの端末の中だけで使います。外へは送りません。</p>`,
+topic:()=>step(2,3)+`<h2 tabindex=-1>いま、何に困っていますか？</h2>${G.cats.slice(0,S.all?99:5).map(c=>{const k=clean(c[0]);return btn('dest',k,nm(k),sub(k),IC[k])}).join('')}${S.all?Object.keys(SEC).map(k=>btn('dest',k,nm(k),sub(k),IC[k])).join(''):btn('more','','そのほかのこと','水道・仕事・医療・子ども・車・ごみ など','＋')}${btn('go','write','選べないので、書いて探す','','✏️')}`,
+kids:()=>step(3,3)+`<div class=ch>${esc(nm(S.k))}</div><h2 tabindex=-1>近いものを選んでください</h2>${D[S.k].kids.map(k=>btn('dest',k,nm(k),sub(k),IC[k])).join('')}`,
+write:()=>`<h2 tabindex=-1>困っていることを、<br>そのまま書いてください</h2><p class=sm>短くても、話し言葉でも大丈夫です。お名前や住所は書かないでください。</p><textarea id=enq enterkeyhint=search aria-label="困っていること" aria-describedby=ener placeholder="例：雨漏りがするけどお金がない">${esc(Q0)}</textarea><div class=er id=ener aria-live=polite></div>${btn('find','','近い案内を探す','入力したら、ここを押してください','🔍','main')}<div id=enr aria-live=polite></div><p class=sm>書いた内容は、お使いの端末の中だけで使います。ご自分で「送る」を押さないかぎり、外へは送りません。</p>`,
 res:()=>result()};
 /* 期限・窓口は、掲載中の文からそのまま抜き出す。書き換えたり計算したりしない */
-const sent=t=>t.replace(/\s+/g,' ').split(/(?<=。)/);
+const sent=t=>t.replace(/\s+/g,' ').match(/[^。]*。|[^。]+$/g)||[]; /* 古いiPhoneでも動く書き方にする（後読みを使わない） */
 function pick(card){const bk=card.querySelector('.bk'),t=bk?bk.textContent:'';const ss=sent(t);
  const dl=ss.filter(s=>/(期限|受付期間|申請期間|募集期間|申込期間)/.test(s)&&/\d+年|\d+月|自治体にご確認/.test(s)).slice(0,2).map(s=>s.trim());
  const m=t.match(/【(?:申請窓口|受付窓口|窓口|受付|申請方法|お?問合せ|お問い合わせ|電話相談|申込・お問合せ)】[^【。※]*(?:。）?|$|(?=[【※]))/);
  const wn=bk?[...bk.querySelectorAll('.bkd')].map(x=>x.textContent).filter(x=>x.length>14&&!/写真がなければ/.test(x)).map(x=>(ss.find(y=>y.includes(x))||x).trim()).filter(x=>!dl.includes(x))[0]||'':'';
  const f=(ss[0]||'').trim(),fs=f&&f.length<=95&&!dl.includes(f)&&f!==wn&&!f.startsWith('【')?f:'';return {dl,wd:m?m[0]:'',wn,fs}}
+/* 弁護士などが作った資料・アプリは「公式の案内」と呼ばない */
+const OPEN=u=>/naganokai\.com|sadahiro-law\.com|youtube\.com|tokoha-u\.ac\.jp|keisobiblio/.test(u)?'開いて見る':'公式の案内で確かめる';
 function cardHtml(c){const a=c.querySelector('a.nm.ext'),n=c.querySelector('.nm').textContent,p=pick(c),bk=c.querySelector('.bk'),th=c.dataset.th||'';
- return `<div class=cd>${th?`<div class=th>${esc(th)}</div>`:''}<div class=nm2>${esc(n)}</div>${p.fs?`<div class=fs>${esc(p.fs)}</div>`:''}${p.dl.map(d=>`<div class="dl${/とされています/.test(d)&&!/延長/.test(d)?' end':''}">${esc(d)}</div>`).join('')}${p.wd?`<div class=wd>${esc(p.wd)}</div>`:''}${p.wn?`<div class=wn>${esc(p.wn)}</div>`:''}${bk?`<details><summary>くわしく見る</summary><div class=bk>${bk.innerHTML}</div></details>`:''}${a?`<a class=go target=_blank rel=noopener href="${esc(a.href)}">公式の案内で確かめる</a>`:'<p class=sm style="margin:8px 0 0">公式ページへのリンクはありません。窓口に確かめてください。</p>'}</div>`}
+ return `<div class=cd>${th?`<div class=th>${esc(th)}</div>`:''}<div class=nm2>${esc(n)}</div>${p.fs?`<div class=fs>${esc(p.fs)}</div>`:''}${p.dl.map(d=>`<div class="dl${/とされています/.test(d)&&!/延長/.test(d)?' end':''}">${esc(d)}</div>`).join('')}${p.wd?`<div class=wd>${esc(p.wd)}</div>`:''}${p.wn?`<div class=wn>${esc(p.wn)}</div>`:''}${bk?`<details><summary>くわしく見る</summary><div class=bk>${bk.innerHTML}</div></details>`:''}${a?`<a class=go target=_blank rel=noopener href="${esc(a.href)}">${OPEN(a.href)}</a>`:'<p class=sm style="margin:8px 0 0">公式ページへのリンクはありません。窓口に確かめてください。</p>'}</div>`}
 const ids=L=>(L||[]).filter(x=>x[1]).map(x=>document.getElementById(x[1])).filter(Boolean);
 function sect(t,L,n,key){if(!L.length)return '';const op=S['o'+key];return `<h3>${t}</h3>${(op?L:L.slice(0,n)).map(cardHtml).join('')}${!op&&L.length>n?btn('open',key,`残り${L.length-n}件も見る`):''}`}
 const secCards=id=>{const o=[];let e=document.getElementById(id).nextElementSibling;while(e&&!e.classList.contains('sub')){if(e.classList.contains('card'))o.push(e);e=e.nextElementSibling}return o};
@@ -2308,7 +2316,7 @@ function point(id){const p=PT[id];if(!p)return '';let src,t='',u='';
  else{src=byT(p[1]);if(!src)return ''}
  if(p[1][0]!=='#'){const b=src.querySelector('.bk');if(!b)return '';t=b.textContent;const a=src.querySelector('a.nm.ext');u=a?a.href:''}
  const s=sent(t).find(y=>y.includes(p[2]));if(!s)return '';
- return `<div class=pt><b>${esc(p[0])}</b><div>${esc(s.trim().replace(/^[①-⑳]\s*/,''))}</div>${u?`<a target=_blank rel=noopener href="${esc(u)}">公式の案内で確かめる</a>`:''}</div>`}
+ return `<div class=pt><b>${esc(p[0])}</b><div>${esc(s.trim().replace(/^[①-⑳]\s*/,''))}</div>${u?`<a target=_blank rel=noopener href="${esc(u)}">${OPEN(u)}</a>`:''}</div>`}
 const points=L=>{const h=(L||[]).map(point).filter(Boolean).slice(0,4).join('');return h?`<h3>あわせて確かめておきたいこと</h3>${h}`:''};
 const SGY=['司法書士','行政書士','弁護士'];
 function kaisai(c){const o=[];document.querySelectorAll('#cald .calday').forEach(d=>[...d.querySelectorAll('a[target]')].forEach(a=>{if(a.textContent.startsWith('（'+c+'）'))o.push([d.querySelector('b').textContent,a])}));return o}
@@ -2337,8 +2345,8 @@ const STOP=/^(支援|制度|必要|被災|地震|震災|自分|自宅|今後|相
 function words(q){return [...new Set((q.normalize('NFKC').match(/[一-龠々]{2,}|[ァ-ヶー]{3,}|[A-Za-z]{3,}/g)||[]))].filter(x=>!STOP.test(x))}
 function kw(q,c,seen){const o=[];for(const x of words(q)){if(seen.includes(norm(x)))continue;const all=[...document.querySelectorAll('.card')].filter(y=>y.textContent.toLowerCase().includes(x.toLowerCase()));const L=all.filter(y=>y.id.startsWith('p2_')||c&&y.closest('#dc_'+c[0]));if(L.length&&all.length<=30)o.push([x,L.sort((a,b)=>ttl(b).includes(x)-ttl(a).includes(x)||!!b.closest('[id^=dc_]')-!!a.closest('[id^=dc_]')).slice(0,3)])}return o.slice(0,2)}
 function find(q){const city=cityOf(q);let t=q;if(city)t=t.split(city[1]).join('').split(city[1].slice(0,-1)).join('');for(const n in AL)AL[n].forEach(x=>{t=t.split(x).join('')});t=t.replace(/熊本県?|(今回の|この(前|間|まえ|あいだ)の|令和\d年)?地震(で|に|の(せい|あと|後|影響)で?)/g,'');
- const n=norm(t).replace(/[\s　]+/g,' ');let seen='';const L=[];for(const i in N){let s=0;for(const [re,p] of N[i].re){const m=n.match(re);if(m){s+=p;seen+='|'+m[0]}}let k=0;N[i].wk.forEach(x=>{if(n.includes(x)){k+=x.length>1?1:.6;if(x.length>1&&!s)seen+='|'+x}});if(s)L.push({i,s:s+Math.min(k,3)*.5});else if(k)L.push({i,s:k,weak:1})}
- L.sort((a,b)=>b.s-a.s);const top=L.length?L[0].s:0,weak=!L.some(x=>!x.weak&&x.s>=2),H=L.filter(x=>weak?x.s>=top*.6:!x.weak&&x.s>=Math.min(3,top)&&x.s>=top*.38).slice(0,4);
+ const n=norm(t).replace(/[\s　]+/g,' ').replace(/(が|は|も)なか/g,'$1ない').replace(/もろ(う|た|て)/g,'もら$1').replace(/(住|す)めん/g,'$1めない').replace(/払えん/g,'払えない');let seen='';const L=[];for(const i in N){let s=0;for(const [re,p] of N[i].re){const m=n.match(re);if(m){s+=p;seen+='|'+m[0]}}let k=0;N[i].wk.forEach(x=>{if(n.includes(x)){k+=x.length>1?1:.6;if(x.length>1&&!s)seen+='|'+x}});if(s)L.push({i,s:s+Math.min(k,3)*.5});else if(k)L.push({i,s:k,weak:1})}
+ L.sort((a,b)=>b.s-a.s);const top=L.length?(L[0].i==='mayou'?5:L[0].s):0,weak=!L.some(x=>!x.weak&&x.s>=2),H=L.filter(x=>weak?x.s>=top*.6:!x.weak&&x.s>=Math.min(3,top)&&x.s>=top*.38).slice(0,4);
  return {hits:H.map(x=>({...x,l:N[x.i].l})),cats:[...new Set(H.map(x=>N[x.i].k))],weak,city,kw:kw(t,city,seen),care:window.ENTRY_CARE.some(x=>n.includes(hira(x)))}}
 window.__entryFind=find;window.__point=point;
 const show=x=>{en.hidden=x;wrap.hidden=!x;back.hidden=!x};
@@ -2354,19 +2362,33 @@ function dest(k){log('困りごと/'+k);const d=D[k];to({...F0,k,i:null,v:d.kids
 function need(i){const n=N[i];if(!n)return;log('用件/'+n.l);const d=D[n.k];to({...F0,k:n.k,i,v:(!S.city&&!S.skip&&!d.sec&&i!=='bengoshi'&&!(n.th&&!n.th.length)&&S.v!=='res')?'city':'res'})}
 const jump=id=>{const el=document.getElementById(id);let p=el&&(el.tagName==='DETAILS'?el:el.closest('details'));while(p){p.open=true;p=p.parentElement&&p.parentElement.closest('details')}el&&setTimeout(()=>{el.scrollIntoView();scrollBy(0,-64)},80)};
 const HOME={v:'home',city:null,k:null,i:null,all:false,skip:false,...F0};
-const A={go:v=>{if(v==='home'){Q0='';to(HOME)}else{if(S.v==='home')log(v==='city'?'はじめる':'書いて探す');to({v,...(v==='topic'||(v==='city'&&S.v==='home')?{k:null,i:null}:{})})}},
+let LAST=[];
+/* 送る前に、電話番号・メール・長い数字は自動で伏せる。名前は機械では分からないので、本人に消してもらう */
+const mask=s=>s.normalize('NFKC').replace(/[\w.+-]+@[\w.-]+/g,'＊').replace(/\d[\d\- ]{3,}\d/g,'＊').replace(/\d{4,}/g,'＊').replace(/\s+/g,' ').trim().slice(0,150);
+const isCare=q=>window.ENTRY_CARE.some(x=>norm(q).includes(hira(x)));
+const A={wrong:()=>{log('違った/'+(LAST[0]?N[LAST[0]].l:'候補なし'));const w=document.getElementById('enw');w.innerHTML=`<div class=cd><p><b>この文を、サイトの改善のために送れます。</b></p><p class=sm>送らなくてもかまいません。<b>相談の申込みではないので、お返事はできません。</b>お名前・住所・電話番号・病気のことなど、知られたくないことは消してから送ってください。</p><textarea id=ens maxlength=150 aria-label="送る文">${esc(mask(Q0))}</textarea>${btn('send','','この文を送る','','📨','main')}${btn('nosend','','送らない')}<p class=sm style="margin:10px 0 0">運営者（弁護士 中山泰誠）が、アクセス集計サービス GoatCounter を通じて受け取ります。</p></div>`;w.scrollIntoView({block:'nearest'})},
+ nosend:()=>{document.getElementById('enw').innerHTML=''},
+ send:()=>{const w=document.getElementById('enw'),t=mask(document.getElementById('ens').value);if(!t)return;
+  if(isCare(t)){Q0=t;document.getElementById('enq').value=t;A.find();return}
+  if(!(window.goatcounter&&window.goatcounter.count)){w.innerHTML='<div class=no>送れませんでした。お使いの設定で、集計が止められているようです。</div>';return}
+  log('文/'+t+'｜出た案内='+(LAST.join(',')||'なし'));w.innerHTML='<div class=no><b>送りました。ありがとうございます。</b><br>お困りごとは、上の案内か、相談会カレンダーからご相談ください。</div>'},
+ go:v=>{if(v==='home'){Q0='';to(HOME)}else{if(S.v==='home')log(v==='city'?'選んで探す':'書いて探す');to({v,...(v==='topic'||(v==='city'&&S.v==='home')?{k:null,i:null}:{})})}},
  back:()=>{if(depth>0)history.back();else{Object.assign(S,HOME,{y:0});draw()}},more:()=>to({all:true}),dest,need,
  city:v=>{const c=G.cities.find(c=>c[0]===+v)||null;log('市町村/'+(c?c[1]:'選ばない'));to({city:c,skip:!c,v:S.k?'res':'topic'})},
  open:k=>{S.y=scrollY;S['o'+k]=true;draw(false);S.y=0},
  list:()=>{log('全部の一覧');to({v:'list'});scrollTo(0,0)},all:()=>{log('市町村の全部/'+S.city[1]);const id='dc_'+S.city[0];to({v:'list'});jump(id)},cal:()=>{log('相談会カレンダー');to({v:'list'});jump('cald')},
  find:()=>{const q=document.getElementById('enq').value.trim(),e=document.getElementById('ener'),o=document.getElementById('enr');Q0=q;o.innerHTML='';if(!q){e.textContent='困っていることを書いてください';return}e.textContent='';const f=find(q);log('書いて探す/'+(f.hits.length?'見つかった':f.kw.length?'言葉の一致だけ':'見つからない'));if(f.city)S.city=f.city;
   let h=f.city?`<div class=ch>${esc(f.city[1])}</div>`:'';if(f.care)h+=`<div class=cd><p><b>つらい気持ちを、ひとりで抱えないでください。</b></p><p class=sm style="margin:0">話を聞いてもらえる電話相談があります。命の危険を感じるときは、119番か110番へ。</p></div>`+[...document.querySelectorAll('.card')].filter(x=>x.id.startsWith('p2_')&&/^こころの健康|こころの健康相談|こころの健康センター/.test((x.querySelector('.nm')||{}).textContent||'')).slice(0,3).map(cardHtml).join('');
-  if(f.hits.length)h+=`<h3>${f.weak?'もしかして、こちらですか':'近いのは、こちらです'}</h3>${f.hits.map(x=>nbtn(x.i)).join('')}`+(f.weak?'':points([...new Set(f.hits.slice(0,2).flatMap(x=>N[x.i].pt.slice(0,2)))].slice(0,3)));
+  if(f.hits.length&&f.hits[0].i==='mayou')h+='<div class=nt><b>どちらがよいかは、このサイトでは判定しません。</b>選び方で使える制度が変わるため、決める前に相談会や窓口でご相談ください。</div>';
+  if(f.hits.length)h+=`<h3>${f.weak?'もしかして、こちらですか':'近いのは、こちらです'}</h3>${f.hits.map((x,i)=>nbtn(x.i).replace('<button','<button data-n='+(i+1))).join('')}`+(f.weak?'':points([...new Set(f.hits.slice(0,2).flatMap((x,_,a)=>N[x.i].pt.slice(0,a[0].i==='mayou'&&x.i==='mayou'?4:2)))].slice(0,f.hits[0].i==='mayou'?4:3)));
+  if(f.hits.length&&!f.weak){const have=f.hits.map(x=>x.i),R=[...new Set(f.hits.slice(0,3).flatMap(x=>N[x.i].r))].filter(x=>N[x]&&!have.includes(x)&&x!=='bengoshi').slice(0,3);if(R.length)h+=`<h3>関連する困りごと</h3>${R.map(nbtn).join('')}`}
   f.kw.forEach(([x,L])=>{h+=`<h3>「${esc(x)}」が載っている案内</h3>${L.slice(0,f.hits.length?2:3).map(cardHtml).join('')}`});
   if(!f.hits.length&&!f.kw.length)h+=`<h3>近い案内を見つけられませんでした</h3><p>別の言い方で書くか、次からお選びください。</p>${nbtn('ikura')}`;
   h+=btn('need','bengoshi','相談会カレンダーを見る','弁護士などに無料で相談できます','📅');
+  if(!f.care)h+=btn('wrong','','探していたものと違う','改善のために教えてください（任意）','🙋')+'<div id=enw aria-live=polite></div>';LAST=f.hits.map(x=>x.i);
   o.innerHTML=h+btn('go','topic','困りごとの一覧から選ぶ','','📋');o.scrollIntoView({block:'nearest'})}};
-en.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b)A[b.dataset.a](b.dataset.v)});
+en.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(b&&b.dataset.n)log('何番目を選んだか/'+b.dataset.n);if(b)A[b.dataset.a](b.dataset.v)});
+en.addEventListener('keydown',e=>{if(e.target.id==='enq'&&e.key==='Enter'&&!e.isComposing&&e.keyCode!==229&&!e.shiftKey){e.preventDefault();e.target.blur();A.find()}});
 en.addEventListener('input',e=>{if(e.target.id==='enq'){Q0=e.target.value;document.getElementById('ener').textContent=''}});
 document.getElementById('enbig').onclick=e=>{const on=en.classList.toggle('big');e.target.textContent=on?'文字を戻す':'文字を大きく'};
 back.querySelector('button').onclick=()=>{Object.assign(S,HOME,{y:0});depth=0;hs('pushState',{...S});draw()};
